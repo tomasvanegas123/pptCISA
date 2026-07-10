@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformación Comercial | Central de Ingenios SA</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- barra de progreso de lectura global -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navegación Sticky Glassmorphism -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                <span class="brand-text">Central de Ingenios <span class="accent-dot">.</span></span>
+                <span class="account-badge">Propuesta Comercial</span>
+            </div>
+            <div class="nav-cta">
+                <a href="#" class="btn-nav disabled-tooltip" data-tooltip="Próximamente">Agendar Sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION (Fondo Oscuro) -->
+    <header class="hero-section">
+        <div class="particle-container" id="particles"></div>
+        <div class="container hero-content">
+            <span class="hero-tagline">Salesforce Sales Cloud + MuleSoft</span>
+            <h1 class="hero-title">Una plataforma a la medida de <br><span class="gradient-text">Central de Ingenios</span></h1>
+            <p class="hero-subtitle">Tomando el control de la operación comercial en campo: sin dependencias, sin barreras y a la velocidad de tu negocio.</p>
+            <div class="hero-actions">
+                <a href="#personas" class="btn-primary">Descubrir la Solución</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. PERSONAS (Fondo Claro) -->
+    <section id="personas" class="section-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Entendemos tus Desafíos</h2>
+                <p class="section-subtitle">La realidad actual de los líderes y el equipo en campo frente a los sistemas rígidos.</p>
+            </div>
+            <div class="grid-3">
+                <!-- Marlon -->
+                <div class="card glass-card reveal">
+                    <div class="card-avatar">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" />
+                        </svg>
+                    </div>
+                    <h3>Marlon</h3>
+                    <p class="role">Gerente de TI</p>
+                    <blockquote class="quote">"Cada vez que necesitamos un cambio en XSales, tenemos que esperar semanas y pagar por ello. No podemos movernos a la velocidad del negocio."</blockquote>
+                </div>
+                <!-- Allan -->
+                <div class="card glass-card reveal">
+                    <div class="card-avatar">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a1.195 1.195 0 0 0 1.744 0l7.25-7.25m-.001 5.495V5.25c0-.621-.504-1.125-1.125-1.125h-5.495M2.25 18v3.75c0 .621.504 1.125 1.125 1.125h3.75m10.125-16.5L12 11.25" />
+                        </svg>
+                    </div>
+                    <h3>Allan</h3>
+                    <p class="role">Gerente Comercial</p>
+                    <blockquote class="quote">"Sé que Salesforce es una solución poderosa, pero necesito entender el retorno antes de justificar la inversión."</blockquote>
+                </div>
+                <!-- Carlos -->
+                <div class="card glass-card reveal">
+                    <div class="card-avatar">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                        </svg>
+                    </div>
+                    <h3>Carlos</h3>
+                    <p class="role">Asesor de Ventas en Campo</p>
+                    <blockquote class="quote">"A veces el sistema no me deja registrar una venta porque falla el geofencing y tengo que esperar aprobación. El cliente ya se fue."</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. HOOK (Fondo Oscuro) -->
+    <section class="section-dark hook-section">
+        <div class="container text-center">
+            <h2 class="hook-text reveal">El mercado no espera.<br><span class="gradient-text">¿Tu plataforma comercial tampoco debería hacerlo, verdad?</span></h2>
+        </div>
+    </section>
+
+    <!-- 4. STRUGGLE (Fondo Claro) -->
+    <section class="section-light struggle-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">El Estado Actual vs. La Fricción Operativa</h2>
+                <p class="section-subtitle">La dependencia tecnológica limita la agilidad frente al mercado e impacta la experiencia en la ruta.</p>
+            </div>
+            
+            <div class="struggle-wrapper">
+                <div class="struggle-info reveal">
+                    <p>Mantener soluciones cerradas genera cuellos de botella críticos: falta de autonomía analítica propia, tiempos de respuesta lentos del proveedor externo e integraciones rígidas con tu core SAP que ralentizan el crecimiento.</p>
+                </div>
+                
+                <div class="metrics-comparison-box reveal">
+                    <!-- Fricción 1 -->
+                    <div class="metric-progress-group">
+                        <div class="metric-labels">
+                            <span class="metric-name">Tiempo para incorporar nueva funcionalidad</span>
+                            <span class="metric-value status-red" id="val-1">SEMANAS</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill bar-red" id="bar-1"></div>
+                        </div>
+                    </div>
+                    <!-- Fricción 2 -->
+                    <div class="metric-progress-group">
+                        <div class="metric-labels">
+                            <span class="metric-name">Visibilidad de ventas en tiempo real</span>
+                            <span class="metric-value status-red" id="val-2">NINGUNA</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill bar-red" id="bar-2"></div>
+                        </div>
+                    </div>
+                    <!-- Fricción 3 -->
+                    <div class="metric-progress-group">
+                        <div class="metric-labels">
+                            <span class="metric-name">Autonomía para reportes de negocio</span>
+                            <span class="metric-value status-red" id="val-3">BAJA</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill bar-red" id="bar-3"></div>
+                        </div>
+                    </div>
+                    <!-- Fricción 4 -->
+                    <div class="metric-progress-group">
+                        <div class="metric-labels">
+                            <span class="metric-name">Flexibilidad de integración con SAP</span>
+                            <span class="metric-value status-red" id="val-4">LIMITADA</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill bar-red" id="bar-4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SHIFT (Fondo Oscuro) -->
+    <section class="section-dark shift-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title text-white">El Cambio de Paradigma</h2>
+                <p class="section-subtitle">Con Salesforce Sales Cloud + MuleSoft, Central de Ingenios toma el control absoluto.</p>
+            </div>
+            
+            <div class="grid-2 shift-container">
+                <div class="shift-illustration reveal">
+                    <div class="hub-visual">
+                        <div class="center-node">Salesforce</div>
+                        <div class="orbit-node node-1">SAP</div>
+                        <div class="orbit-node node-2">110 Asesores</div>
+                        <div class="orbit-node node-3">MuleSoft</div>
+                    </div>
+                </div>
+                
+                <div class="shift-bullets reveal">
+                    <ul class="custom-bullets">
+                        <li>
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h4>Personalización sin ataduras</h4>
+                                <p>Modifica reglas de negocio y flujos visualmente mediante Flow Builder, Apex y AppExchange sin depender de desarrollos externos complejos.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h4>Integración robusta con SAP vía MuleSoft</h4>
+                                <p>Conecta datos maestros de clientes, inventarios y pedidos de manera segura, reduciendo tiempos de latencia y eliminando silos.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h4>Analytics nativo y en tiempo real</h4>
+                                <p>Dashboards estratégicos y operativos por vendedor, zona, ruta y región al instante, con exportación e insights de negocio inmediatos.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                            </div>
+                            <div>
+                                <h4>Autonomía en configuraciones críticas</h4>
+                                <p>Gestión de perímetros de geofencing, optimización de rutas comerciales y flujos de aprobación avanzados autogestionados por tu equipo.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. RESOLUTION (Fondo Claro) -->
+    <section class="section-light resolution-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">El Estado Futuro Concedido</h2>
+                <p class="section-subtitle">Cómo se transforma el día a día operativo tras adoptar la flexibilidad de la nube líder del mercado.</p>
+            </div>
+            
+            <div class="grid-3">
+                <!-- Marlon Futuro -->
+                <div class="card glass-card border-accent reveal">
+                    <div class="card-avatar success-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon text-white">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </div>
+                    <h3>Marlon</h3>
+                    <p class="role">Gerente de TI</p>
+                    <blockquote class="quote positive">"Ahora mi equipo configura los flujos internos del negocio y las integraciones con SAP sin tener que esperar al proveedor externo."</blockquote>
+                </div>
+                <!-- Allan Futuro -->
+                <div class="card glass-card border-accent reveal">
+                    <div class="card-avatar success-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon text-white">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </div>
+                    <h3>Allan</h3>
+                    <p class="role">Gerente Comercial</p>
+                    <blockquote class="quote positive">"Tenemos visibilidad completa y directa de cada venta en el preciso momento en que ocurre, optimizando las proyecciones."</blockquote>
+                </div>
+                <!-- Carlos Futuro -->
+                <div class="card glass-card border-accent reveal">
+                    <div class="card-avatar success-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="avatar-icon text-white">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </div>
+                    <h3>Carlos</h3>
+                    <p class="role">Asesor de Ventas en Campo</p>
+                    <blockquote class="quote positive">"Si hay alguna excepción o el cliente necesita una validación especial, el flujo de aprobación corre en segundos directamente desde mi celular."</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. IMPACT (Fondo Oscuro - Stats Animados) -->
+    <section class="section-dark impact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title text-white">Impacto de Negocio Proyectado</h2>
+                <p class="section-subtitle">Métricas basadas en el rendimiento real de la industria de Consumo Masivo (CPG) con Salesforce.</p>
+            </div>
+            
+            <div class="grid-4 stats-grid">
+                <div class="stat-box reveal">
+                    <div class="stat-number gradient-text" data-target="110">0</div>
+                    <p class="stat-label">Asesores Conectados en Campo</p>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-number gradient-text" data-target="30">0</div>
+                    <p class="stat-label">% Reducción en Ciclo de Venta</p>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-number gradient-text" data-target="5">0</div>
+                    <p class="stat-label">x Más Velocidad en Nuevas Funcionalidades</p>
+                </div>
+                <div class="stat-box reveal">
+                    <div class="stat-number gradient-text" data-target="25">0</div>
+                    <p class="stat-label">% Productividad Comercial Promedio (ROI)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CTA (Fondo Oscuro Profundo) -->
+    <section class="section-dark cta-section">
+        <div class="container text-center">
+            <div class="cta-card reveal">
+                <h2 class="cta-title">¿Listo para la siguiente conversación?</h2>
+                <p class="cta-subtitle">Construyamos juntos una demostración personalizada enfocada enteramente en los procesos y rutas de Central de Ingenios.</p>
+                
+                <div class="cta-action-area">
+                    <button class="btn-large disabled-tooltip" data-tooltip="Próximamente">Agendemos una sesión</button>
+                    <span class="cta-note">Salesforce preparará un entorno demo configurado con las necesidades compartidas por tu equipo de TI y Comercial.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CDN de GSAP y ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
